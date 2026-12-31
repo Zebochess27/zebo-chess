@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #18232b;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    padding: 25px;
+    background: #10191f;
+}
+
+header h1 {
+    color: #d6b36a;
+    margin-bottom: 10px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.menu, .board-area {
+    background: #24343e;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.menu button {
+    display: block;
+    width: 230px;
+    padding: 13px;
+    margin: 15px auto;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.menu button:hover {
+    background: #d6b36a;
+}
+
+#chessboard {
+    width: 320px;
+    height: 320px;
+    background: #eee;
+    margin-top: 20px;
+}
+
+
+@media (max-width: 600px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 8px;
+        gap: 20px;
+    }
+
+    .menu, .board-area {
+        width: 100%;
+        max-width: 380px;
+        padding: 15px;
+    }
+
+    #chessboard {
+        width: min(100%, 340px) !important;
+        height: auto !important;
+        aspect-ratio: 1 / 1;
+        margin: 15px auto;
+    }
+
+    #moveHistory {
+        max-height: 140px;
+    }
+}
+
+
+
+/* Yurishlar tarixi */
+.board-area {
+    min-width: 360px;
+}
+
+#moveHistory {
+    margin-top: 15px;
+    padding: 12px 12px 12px 35px;
+    background: #18232b;
+    border-radius: 10px;
+    max-height: 180px;
+    overflow-y: auto;
+    text-align: left;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 20px;
+}
+
+#moveHistory li {
+    padding: 8px;
+    background: #30434d;
+    border-radius: 6px;
+    color: #f1d18a;
+    font-weight: bold;
+}
+
+.board-area h3 {
+    margin-top: 25px;
+    color: #d6b36a;
+}

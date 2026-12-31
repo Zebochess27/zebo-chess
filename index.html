@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZEBO CHESS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>♟ ZEBO CHESS</h1>
+        <p>Shaxmat olamiga xush kelibsiz!</p>
+    </header>
+
+    <main>
+        <section class="menu" id="homeScreen">
+            <h2>O‘yin turini tanlang</h2>
+
+        
+
+            <button onclick="chooseLevel('beginner')">     🟢 Beginner — Oson </button>
+
+            <button onclick="chooseLevel('intermediate')">
+            &#x20;   🟡 Intermediate — O‘rta
+            </button>
+
+            <button onclick="chooseLevel('advanced')">
+            &#x20;   🔴 Advanced — Qiyin
+            </button>
+
+            <button onclick="startGame('friend')">
+            &#x20;   👥 Do‘st bilan o‘ynash
+            </button>
+
+            <button onclick="showRating()">
+            &#x20;   🏆 Mening reytingim
+            </button>
+   
+
+            
+        </section>
+
+        <section class="board-area" id="gameScreen" style="display: none;">
+            <button onclick="showMenu()">⬅️ Orqaga</button>
+
+            <h2>Shaxmat taxtasi</h2>
+            <p id="gameStatus">Oq yuradi</p>
+
+            <div id="chessboard"></div>
+
+            <h3>📜 Yurishlar tarixi</h3>
+            <ol id="moveHistory"></ol>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
